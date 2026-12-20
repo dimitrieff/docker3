@@ -2,7 +2,7 @@ const express = require('express')
 const app = express()
 
 app.get('/', (req, res) => {
-  res.send('<h1>Hello WathTower!</h1>')
+  res.send('<h1>Hello WathTower without value!</h1>')
 })
 
 const PORT = 8080
