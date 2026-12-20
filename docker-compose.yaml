@@ -1,4 +1,9 @@
 services:
+  express:
+    image: dimitrieff/express
+    ports:
+      - 8080:8080
+    container_name: express
   watchtower:
     image: nickfedor/watchtower
     environment:
